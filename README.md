@@ -77,4 +77,5 @@ parking_management_system/
 ## Author
 
 **Giridharan Kumaresan** — GitHub: [@giridharan-0211](https://github.com/giridharan-0211)
+
 **NandhaKumar Ramadoss** — GitHub: [@nandhakumar-ramadoss](https://github.com/nandhakumar-ramadoss)
